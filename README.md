@@ -37,6 +37,16 @@ Leadership wants the month's revenue before the books close, then asks why the f
 
 **Screens in the Demo:** Overview · Flash File · Waterfall · Versions & Bridge · Movers · Trend · Client View · Month in Review · Billing Days · Slides · Checks · Definitions & Method
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Flash Total (Net Revenue)** | The official flash total for net revenue in the selected period. |
+| **Recurring and Non-Recurring Split** | How much of the flash is recurring and how much is non-recurring. |
+| **Variance Against Forecast** | The flash compared with forecast, and also with last month, plan and last year. |
+| **Gross → Net Give-Away** | Discounts, rebate accruals, concessions and credit notes that take gross revenue down to net. |
+| **Top Movers** | Clients with the largest movements, sorted by movement. |
+
 ## How It Works
 
 ```text
